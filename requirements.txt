@@ -1,0 +1,4 @@
+PyQt5>=5.15
+openai>=1.0
+markdown>=3.4
+Pygments>=2.15

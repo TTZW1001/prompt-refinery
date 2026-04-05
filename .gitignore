@@ -1,0 +1,9 @@
+.appdata/history/
+.appdata/logs/
+.appdata/config.json
+build/
+build_release/
+dist/
+release/
+__pycache__/
+*.pyc
